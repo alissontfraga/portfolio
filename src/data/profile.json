@@ -1,13 +1,13 @@
 {
-  "name": "SEU NOME",
-  "initials": "SN",
-  "email": "seu@email.com",
-  "phone": "+55 00 00000-0000",
-  "whatsapp": "https://wa.me/5500000000000",
-  "github": "https://github.com/seu-usuario",
-  "linkedin": "https://linkedin.com/in/seu-usuario",
-  "resumeUrl": "/resume.pdf",
-  "photoUrl": "",
+  "name": "ALISSON TELES FRAGA",
+  "initials": "AF",
+  "email": "alissontfcontato2@gmail.com",
+  "phone": "+55 75 983702003",
+  "whatsapp": "https://wa.me/5575983702003",
+  "github": "https://github.com/alissontfraga",
+  "linkedin": "https://linkedin.com/in/alissontelesfraga",
+  "resumeUrl": "/AlissonFraga_CV.pdf",
+  "photoUrl": "profile-photo.png",
   "projects": [
     {
       "id": "expenses",
