@@ -1,6 +1,9 @@
 node_modules
 dist
 dist-ssr
+admin/dist
+src/data/*.tmp
+public/uploads/**/*.tmp
 *.local
 .env
 .env.*

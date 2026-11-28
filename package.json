@@ -7,7 +7,12 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "typecheck:admin": "tsc -p admin/tsconfig.json --noEmit",
+    "admin": "node scripts/admin.mjs",
+    "admin:server": "node server/admin.mjs",
+    "admin:web": "vite --config admin/vite.config.ts",
+    "test:admin": "node --test server/admin.test.mjs"
   },
   "dependencies": {
     "react": "^19.1.0",
