@@ -55,17 +55,34 @@ export function Education() {
 
             <ul className="mt-5 space-y-3">
               {t.education.certifications.map((certification) => (
-                <li key={certification.name}>
+                <li key={certification.id}>
                   <a
                     href={certification.url}
                     target="_blank"
                     rel="noreferrer"
                     className="group flex items-start gap-3 rounded-xl border border-line bg-white/[0.02] p-3.5 transition-colors hover:border-accent/40"
                   >
-                    <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden />
+                    {certification.image ? (
+                      <img
+                        src={certification.image}
+                        alt=""
+                        loading="lazy"
+                        className="h-12 w-12 shrink-0 rounded-lg border border-line object-cover"
+                      />
+                    ) : (
+                      <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden />
+                    )}
                     <span className="min-w-0 flex-1">
                       <span className="block text-sm font-medium leading-snug text-ink">{certification.name}</span>
-                      <span className="mt-0.5 block text-xs text-muted">{certification.issuer}</span>
+                      <span className="mt-0.5 block text-xs text-muted">
+                        {certification.issuer}
+                        {certification.date ? ` · ${certification.date}` : ''}
+                      </span>
+                      {certification.description && (
+                        <span className="mt-1 block text-xs leading-relaxed text-muted">
+                          {certification.description}
+                        </span>
+                      )}
                     </span>
                     <ArrowUpRightIcon className="h-4 w-4 shrink-0 text-muted transition-all group-hover:-translate-y-0.5 group-hover:text-accent" />
                   </a>
