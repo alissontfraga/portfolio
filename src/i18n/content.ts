@@ -87,6 +87,7 @@ export interface Content {
     subtitle: string
     codeLabel: string
     demoLabel: string
+    moreRepos: string
     items: Record<ProjectId, ProjectCopy>
   }
   skills: {

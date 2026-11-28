@@ -95,6 +95,7 @@
     "subtitle": "Aplicações completas, do modelo de dados à interface.",
     "codeLabel": "Código",
     "demoLabel": "Demo",
+    "moreRepos": "Mais repositórios no GitHub",
     "items": {
       "expenses": {
         "title": "Controle de Gastos Residenciais",

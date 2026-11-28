@@ -95,6 +95,7 @@
     "subtitle": "Complete applications, from data modeling to user interfaces.",
     "codeLabel": "Code",
     "demoLabel": "Demo",
+    "moreRepos": "More repositories on GitHub",
     "items": {
       "expenses": {
         "title": "Household Expense Tracker",

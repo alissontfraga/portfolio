@@ -1,12 +1,17 @@
 import { profile } from '../../data/profile'
+import { content } from '../../i18n/content'
 import { useLanguage } from '../../i18n/LanguageContext'
 import { cn } from '../../lib/cn'
 import { Badge } from '../ui/Badge'
+import { ButtonLink } from '../ui/Button'
 import { Card } from '../ui/Card'
 import { Reveal } from '../ui/Reveal'
 import { Section } from '../ui/Section'
 import { SectionTitle } from '../ui/SectionTitle'
+import { StableLabel } from '../ui/StableLabel'
 import { ArrowUpRightIcon, GitHubIcon } from '../icons'
+
+const MORE_REPOS_LABELS = [content.pt.projects.moreRepos, content.en.projects.moreRepos]
 
 export function Projects() {
   const { t } = useLanguage()
@@ -75,6 +80,20 @@ export function Projects() {
           )
         })}
       </div>
+
+      <Reveal className="mt-10 flex justify-center" delay={profile.projects.length * 80}>
+        <ButtonLink
+          href={profile.github}
+          target="_blank"
+          rel="noreferrer"
+          variant="outline"
+          size="lg"
+        >
+          <GitHubIcon className="h-4 w-4" />
+          <StableLabel variants={MORE_REPOS_LABELS}>{t.projects.moreRepos}</StableLabel>
+          <ArrowUpRightIcon className="h-4 w-4" />
+        </ButtonLink>
+      </Reveal>
     </Section>
   )
 }

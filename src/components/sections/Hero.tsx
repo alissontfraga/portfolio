@@ -1,9 +1,13 @@
 import { useState } from 'react'
 import { profile } from '../../data/profile'
+import { content } from '../../i18n/content'
 import { useLanguage } from '../../i18n/LanguageContext'
 import { ButtonLink } from '../ui/Button'
 import { SocialLinks } from '../ui/SocialLinks'
+import { StableLabel } from '../ui/StableLabel'
 import { ArrowRightIcon, DownloadIcon } from '../icons'
+
+const CV_LABELS = [content.pt.hero.downloadCv, content.en.hero.downloadCv]
 
 export function Hero() {
   const { t } = useLanguage()
@@ -30,7 +34,7 @@ export function Hero() {
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <ButtonLink href={profile.resumeUrl} download size="lg">
               <DownloadIcon className="h-4 w-4" />
-              {t.hero.downloadCv}
+              <StableLabel variants={CV_LABELS}>{t.hero.downloadCv}</StableLabel>
             </ButtonLink>
             <ButtonLink href="#projetos" variant="outline" size="lg">
               {t.hero.viewProjects}

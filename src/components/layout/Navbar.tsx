@@ -1,10 +1,14 @@
 import { useEffect, useState } from 'react'
 import { profile } from '../../data/profile'
+import { content } from '../../i18n/content'
 import { useLanguage } from '../../i18n/LanguageContext'
 import { useScrollSpy } from '../../hooks/useScrollSpy'
 import { cn } from '../../lib/cn'
 import { ButtonLink } from '../ui/Button'
+import { StableLabel } from '../ui/StableLabel'
 import { CloseIcon, DownloadIcon, MenuIcon } from '../icons'
+
+const CV_LABELS = [content.pt.hero.downloadCv, content.en.hero.downloadCv]
 
 const NAV = [
   { id: 'sobre', key: 'about' },
@@ -100,7 +104,9 @@ export function Navbar() {
             className="hidden h-9 px-4 text-xs sm:inline-flex"
           >
             <DownloadIcon className="h-4 w-4" />
-            <span className="hidden md:inline">{t.hero.downloadCv}</span>
+            <span className="hidden md:inline">
+              <StableLabel variants={CV_LABELS}>{t.hero.downloadCv}</StableLabel>
+            </span>
             <span className="md:hidden">CV</span>
           </ButtonLink>
 
