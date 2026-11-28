@@ -1,0 +1,291 @@
+{
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "education": "Education",
+    "concepts": "Concepts",
+    "contact": "Contact"
+  },
+  "hero": {
+    "role": "Software Developer · Software Engineering Student",
+    "tagline": "Software developer focused on building efficient solutions, writing well-structured code and continuously learning.",
+    "downloadCv": "Download résumé",
+    "viewProjects": "View projects",
+    "photoAlt": "Profile photo",
+    "scroll": "Scroll to explore"
+  },
+  "about": {
+    "eyebrow": "About me",
+    "title": "My journey in software development",
+    "paragraphs": [
+      "I'm a Software Engineering student with 2 years of hands-on experience building applications. Throughout this time, I've worked on projects involving APIs, interfaces, data modeling, business logic and integration between different layers.",
+      "I've primarily worked with Java and Spring Boot, while also exploring technologies like C#/.NET, React and TypeScript. I enjoy learning through hands-on experience, understanding how different parts of an application work together and finding ways to build simple, well-organized and efficient solutions."
+    ],
+    "stats": [
+      {
+        "value": "2+",
+        "label": "years of hands-on experience"
+      },
+      {
+        "value": "8",
+        "label": "complete projects"
+      },
+      {
+        "value": "5th",
+        "label": "semester of Software Engineering"
+      },
+      {
+        "value": "3",
+        "label": "certifications"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Location",
+        "value": "Bahia, Brazil"
+      },
+      {
+        "label": "Focus",
+        "value": "Back-end · Front-end · Full stack"
+      },
+      {
+        "label": "Education",
+        "value": "Software Engineering (in progress)"
+      },
+      {
+        "label": "Languages",
+        "value": "Portuguese (native) · English (intermediate)"
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": "Experience",
+    "title": "Where I've been building",
+    "subtitle": "Hands-on software development and customer-facing experience.",
+    "items": [
+      {
+        "role": "Software Development",
+        "company": "Personal projects and technical challenges",
+        "period": "2025 – Present",
+        "description": "Developing complete applications, including data modeling, REST APIs, business logic and integration with user interfaces.",
+        "bullets": [
+          "Implemented JWT authentication and role-based access control (USER/ADMIN)",
+          "Data persistence and layered code organization",
+          "Projects built from scratch and deployed in Docker-based environments"
+        ]
+      },
+      {
+        "role": "Customer Service",
+        "company": "Snack Bar",
+        "period": "2020 – Present",
+        "description": "Serving customers, answering questions about products, taking orders, handling payments and keeping daily operations organized.",
+        "bullets": [
+          "Direct customer communication and problem-solving",
+          "Order processing and organization in a high-volume environment",
+          "Payment handling and cash register management"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "What I've built",
+    "subtitle": "Complete applications, from data modeling to user interfaces.",
+    "codeLabel": "Code",
+    "demoLabel": "Demo",
+    "items": {
+      "expenses": {
+        "title": "Household Expense Tracker",
+        "description": "An application for managing household expenses, recording transactions and viewing reports. Independently developed as part of a seven-day technical challenge, covering back-end, front-end and database development.",
+        "highlights": [
+          "7-day challenge"
+        ]
+      },
+      "picpay": {
+        "title": "PicPay Backend Challenge",
+        "description": "A transfer API for users and merchants, featuring balance validation, transaction restrictions, authorization and notifications.",
+        "highlights": [
+          "Business logic"
+        ]
+      },
+      "unspoken": {
+        "title": "Unspoken Words",
+        "description": "A web application featuring JWT authentication stored in an HttpOnly cookie, with a focus on security and user experience.",
+        "highlights": [
+          "Full-stack development",
+          "Next.js interface"
+        ]
+      }
+    }
+  },
+  "skills": {
+    "eyebrow": "Skills",
+    "title": "Tools I work with",
+    "subtitle": "Technologies I use to build applications from end to end.",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          "Java",
+          "C#",
+          "JavaScript",
+          "TypeScript"
+        ]
+      },
+      {
+        "title": "Back-end",
+        "items": [
+          "Spring Boot",
+          "ASP.NET Core",
+          "REST APIs",
+          "JWT",
+          "Access control"
+        ]
+      },
+      {
+        "title": "Front-end",
+        "items": [
+          "React",
+          "Next.js",
+          "HTML",
+          "CSS",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "title": "Databases",
+        "items": [
+          "PostgreSQL",
+          "SQL",
+          "Data modeling",
+          "Flyway"
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          "Git",
+          "GitHub",
+          "Docker",
+          "Testing"
+        ]
+      }
+    ]
+  },
+  "education": {
+    "eyebrow": "Education",
+    "title": "Academic background",
+    "subtitle": "Ongoing degree and additional certifications.",
+    "degree": {
+      "school": "Anhanguera",
+      "course": "Software Engineering",
+      "period": "5th semester",
+      "expected": "Expected graduation: December 2028",
+      "status": "In progress"
+    },
+    "disciplinesTitle": "Relevant coursework",
+    "disciplines": [
+      "Algorithms and Structured Programming",
+      "Object-Oriented Programming",
+      "Computational Logic and Mathematics",
+      "Object-Oriented Analysis",
+      "Data Modeling",
+      "Database Programming and Development",
+      "Requirements Engineering",
+      "Software Engineering",
+      "Cloud Computing",
+      "Artificial Intelligence"
+    ],
+    "certificationsTitle": "Certifications",
+    "certifications": [
+      {
+        "id": "cs50x",
+        "name": "CS50x",
+        "issuer": "Harvard University",
+        "url": "https://cs50.harvard.edu/x/"
+      },
+      {
+        "id": "aws-academy-cloud-foundations",
+        "name": "AWS Academy Cloud Foundations",
+        "issuer": "AWS Academy",
+        "url": "https://aws.amazon.com/training/awsacademy/"
+      },
+      {
+        "id": "cyber-threat-management",
+        "name": "Cyber Threat Management",
+        "issuer": "Cisco Networking Academy",
+        "url": "https://www.netacad.com/courses/cyber-threat-management"
+      }
+    ]
+  },
+  "concepts": {
+    "eyebrow": "Concepts",
+    "title": "Concepts I work with",
+    "subtitle": "Fundamentals applied across projects and coursework.",
+    "items": [
+      {
+        "title": "Object-Oriented Programming",
+        "description": "Classes, inheritance, polymorphism and encapsulation applied to domain modeling."
+      },
+      {
+        "title": "REST APIs",
+        "description": "Endpoint design, HTTP methods, status codes and consistent API contracts."
+      },
+      {
+        "title": "Authentication & Authorization",
+        "description": "JWT, HttpOnly cookies and role-based access control (USER/ADMIN)."
+      },
+      {
+        "title": "Layered Architecture",
+        "description": "Clear separation of controllers, services, repositories and domain logic."
+      },
+      {
+        "title": "Data Modeling",
+        "description": "Entities, relationships, keys and database normalization."
+      },
+      {
+        "title": "SQL & Relational Databases",
+        "description": "Queries, joins, indexes and referential integrity using PostgreSQL."
+      },
+      {
+        "title": "Docker",
+        "description": "Application containerization and reproducible environments."
+      },
+      {
+        "title": "Cloud Computing",
+        "description": "Cloud fundamentals, services and deployment concepts (AWS Academy)."
+      },
+      {
+        "title": "AI Fundamentals",
+        "description": "Machine learning concepts and practical applications."
+      },
+      {
+        "title": "Requirements Engineering",
+        "description": "Requirements gathering, analysis and documentation."
+      },
+      {
+        "title": "Git & Version Control",
+        "description": "Branching, meaningful commits and collaborative workflows."
+      },
+      {
+        "title": "Software Testing",
+        "description": "Automated testing of business logic and application integration."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk",
+    "subtitle": "I'm open to new opportunities, freelance projects and meaningful conversations. Feel free to reach out by email or connect with me on social media.",
+    "emailCta": "Send an email",
+    "copyEmail": "Copy email",
+    "copied": "Copied!"
+  },
+  "footer": {
+    "builtWith": "Built with React, TypeScript and Tailwind CSS",
+    "rights": "All rights reserved.",
+    "backToTop": "Back to top"
+  }
+}

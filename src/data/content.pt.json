@@ -1,0 +1,291 @@
+{
+  "nav": {
+    "about": "Sobre",
+    "experience": "Experiência",
+    "projects": "Projetos",
+    "skills": "Habilidades",
+    "education": "Formação",
+    "concepts": "Conceitos",
+    "contact": "Contato"
+  },
+  "hero": {
+    "role": "Desenvolvedor · Estudante de Engenharia de Software",
+    "tagline": "Desenvolvedor de software com foco na criação de soluções eficientes, código bem estruturado e aprendizado contínuo.",
+    "downloadCv": "Baixar currículo",
+    "viewProjects": "Ver projetos",
+    "photoAlt": "Foto de perfil",
+    "scroll": "Role para explorar"
+  },
+  "about": {
+    "eyebrow": "Sobre mim",
+    "title": "Minha jornada no desenvolvimento",
+    "paragraphs": [
+      "Sou estudante de Engenharia de Software com 2 anos de experiência prática no desenvolvimento de aplicações. Já construí APIs e interfaces completas, passando pela modelagem de dados, implementação de regras de negócio e integração entre camadas.",
+      "Tenho trabalhado principalmente com Java e Spring Boot, além de explorar tecnologias como C#/.NET, React e TypeScript. Gosto de aprender na prática, entender como cada parte de uma aplicação se conecta e encontrar maneiras de construir soluções simples, organizadas e eficientes."
+    ],
+    "stats": [
+      {
+        "value": "2+",
+        "label": "anos de experiência prática"
+      },
+      {
+        "value": "8",
+        "label": "projetos completos"
+      },
+      {
+        "value": "5º",
+        "label": "período em Engenharia de Software"
+      },
+      {
+        "value": "3",
+        "label": "certificações"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Localização",
+        "value": "Bahia, Brasil"
+      },
+      {
+        "label": "Foco",
+        "value": "Back-end · Front-end · Full stack"
+      },
+      {
+        "label": "Formação",
+        "value": "Engenharia de Software (em andamento)"
+      },
+      {
+        "label": "Idiomas",
+        "value": "Português (nativo) · Inglês (intermediário)"
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": "Experiência",
+    "title": "Minha experiência na prática",
+    "subtitle": "Desenvolvimento de software na prática e vivência com atendimento ao público.",
+    "items": [
+      {
+        "role": "Desenvolvimento de Software",
+        "company": "Projetos pessoais e desafios técnicos",
+        "period": "2025 – Atual",
+        "description": "Desenvolvimento de aplicações completas, incluindo modelagem de dados, APIs REST, regras de negócio e integração com interfaces.",
+        "bullets": [
+          "Implementação de autenticação JWT e controle de acesso por perfil (USER/ADMIN)",
+          "Persistência de dados e organização do código em camadas",
+          "Projetos entregues do zero ao ambiente com Docker"
+        ]
+      },
+      {
+        "role": "Atendimento ao Cliente",
+        "company": "Lanchonete",
+        "period": "2020 – Atual",
+        "description": "Atendimento ao público, esclarecimento de dúvidas sobre produtos, registro de pedidos, cobrança e organização do atendimento.",
+        "bullets": [
+          "Comunicação direta com clientes e resolução de problemas",
+          "Registro e organização de pedidos em ambiente de alto fluxo",
+          "Responsabilidade com cobrança e fechamento de caixa"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Projetos",
+    "title": "O que já construí",
+    "subtitle": "Aplicações completas, do modelo de dados à interface.",
+    "codeLabel": "Código",
+    "demoLabel": "Demo",
+    "items": {
+      "expenses": {
+        "title": "Controle de Gastos Residenciais",
+        "description": "Aplicação para controle de gastos residenciais com registro de transações e consulta de relatórios. Desenvolvida individualmente em um desafio técnico de sete dias, cobrindo back-end, front-end e banco de dados.",
+        "highlights": [
+          "Desafio de 7 dias"
+        ]
+      },
+      "picpay": {
+        "title": "PicPay Backend Challenge",
+        "description": "API de transferências entre usuários e lojistas, com validação de saldo, restrições de transação, autorização e notificação.",
+        "highlights": [
+          "Regras de negócio"
+        ]
+      },
+      "unspoken": {
+        "title": "Unspoken Words",
+        "description": "Aplicação web com autenticação baseada em JWT armazenado em cookie HttpOnly, com foco em segurança e experiência de uso.",
+        "highlights": [
+          "fullstack",
+          "Interface em Next.js"
+        ]
+      }
+    }
+  },
+  "skills": {
+    "eyebrow": "Habilidades",
+    "title": "Tecnologias que utilizo",
+    "subtitle": "Tecnologias que uso para construir aplicações de ponta a ponta.",
+    "groups": [
+      {
+        "title": "Linguagens",
+        "items": [
+          "Java",
+          "C#",
+          "JavaScript",
+          "TypeScript"
+        ]
+      },
+      {
+        "title": "Back-end",
+        "items": [
+          "Spring Boot",
+          "ASP.NET Core",
+          "APIs REST",
+          "JWT",
+          "Controle de acesso"
+        ]
+      },
+      {
+        "title": "Front-end",
+        "items": [
+          "React",
+          "Next.js",
+          "HTML",
+          "CSS",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "title": "Banco de dados",
+        "items": [
+          "PostgreSQL",
+          "SQL",
+          "Modelagem de dados",
+          "Flyway"
+        ]
+      },
+      {
+        "title": "Ferramentas",
+        "items": [
+          "Git",
+          "GitHub",
+          "Docker",
+          "Testes"
+        ]
+      }
+    ]
+  },
+  "education": {
+    "eyebrow": "Formação",
+    "title": "Base acadêmica",
+    "subtitle": "Graduação em andamento e certificações complementares.",
+    "degree": {
+      "school": "Anhanguera",
+      "course": "Engenharia de Software",
+      "period": "5º período",
+      "expected": "Previsão de conclusão: dezembro/2028",
+      "status": "Em andamento"
+    },
+    "disciplinesTitle": "Disciplinas relevantes",
+    "disciplines": [
+      "Algoritmos e Programação Estruturada",
+      "Linguagem Orientada a Objetos",
+      "Lógica e Matemática Computacional",
+      "Análise Orientada a Objetos",
+      "Modelagem de Dados",
+      "Programação e Desenvolvimento de Banco de Dados",
+      "Engenharia de Requisitos",
+      "Engenharia de Software",
+      "Computação em Nuvem",
+      "Inteligência Artificial"
+    ],
+    "certificationsTitle": "Certificações",
+    "certifications": [
+      {
+        "id": "cs50x",
+        "name": "CS50x",
+        "issuer": "Harvard University",
+        "url": "https://cs50.harvard.edu/x/"
+      },
+      {
+        "id": "aws-academy-cloud-foundations",
+        "name": "AWS Academy Cloud Foundations",
+        "issuer": "AWS Academy",
+        "url": "https://aws.amazon.com/training/awsacademy/"
+      },
+      {
+        "id": "cyber-threat-management",
+        "name": "Cyber Threat Management",
+        "issuer": "Cisco Network Academy",
+        "url": "https://www.netacad.com/courses/cyber-threat-management"
+      }
+    ]
+  },
+  "concepts": {
+    "eyebrow": "Conceitos",
+    "title": "Fundamentos que aplico",
+    "subtitle": "Fundamentos aplicados nos projetos e na graduação.",
+    "items": [
+      {
+        "title": "Programação Orientada a Objetos",
+        "description": "Classes, herança, polimorfismo e encapsulamento aplicados à modelagem de domínio."
+      },
+      {
+        "title": "APIs REST",
+        "description": "Estruturação de endpoints, verbos HTTP, códigos de status e contratos consistentes."
+      },
+      {
+        "title": "Autenticação e Autorização",
+        "description": "JWT, cookies HttpOnly e controle de acesso por perfil (USER/ADMIN)."
+      },
+      {
+        "title": "Arquitetura em Camadas",
+        "description": "Separação clara entre controllers, services, repositórios e domínio."
+      },
+      {
+        "title": "Modelagem de Dados",
+        "description": "Entidades, relacionamentos, chaves e normalização."
+      },
+      {
+        "title": "SQL e Bancos Relacionais",
+        "description": "Consultas, joins, índices e integridade referencial com PostgreSQL."
+      },
+      {
+        "title": "Docker",
+        "description": "Containerização de aplicações e ambientes reproduzíveis."
+      },
+      {
+        "title": "Computação em Nuvem",
+        "description": "Fundamentos de cloud, serviços e deploy (AWS Academy)."
+      },
+      {
+        "title": "Fundamentos de IA",
+        "description": "Conceitos de aprendizado de máquina e aplicações práticas."
+      },
+      {
+        "title": "Engenharia de Requisitos",
+        "description": "Levantamento, análise e documentação de requisitos."
+      },
+      {
+        "title": "Git e Versionamento",
+        "description": "Branches, commits semânticos e fluxo de colaboração."
+      },
+      {
+        "title": "Testes de Software",
+        "description": "Testes automatizados de regras de negócio e integração."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contato",
+    "title": "Vamos conversar",
+    "subtitle": "Estou aberto a oportunidades, freelas e boas conversas. Entre em contato por e-mail ou pelas redes sociais.",
+    "emailCta": "Enviar e-mail",
+    "copyEmail": "Copiar e-mail",
+    "copied": "Copiado!"
+  },
+  "footer": {
+    "builtWith": "Feito com React, TypeScript e Tailwind CSS",
+    "rights": "Todos os direitos reservados.",
+    "backToTop": "Voltar ao topo"
+  }
+}

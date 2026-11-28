@@ -1,0 +1,50 @@
+{
+  "name": "SEU NOME",
+  "initials": "SN",
+  "email": "seu@email.com",
+  "phone": "+55 00 00000-0000",
+  "whatsapp": "https://wa.me/5500000000000",
+  "github": "https://github.com/seu-usuario",
+  "linkedin": "https://linkedin.com/in/seu-usuario",
+  "resumeUrl": "/resume.pdf",
+  "photoUrl": "",
+  "projects": [
+    {
+      "id": "expenses",
+      "tech": [
+        "C#/.NET 10",
+        "ASP.NET Core",
+        "React",
+        "TypeScript",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "repo": "#",
+      "image": "/uploads/projects/dashboard-fae38f45.png"
+    },
+    {
+      "id": "picpay",
+      "tech": [
+        "Java",
+        "Spring Boot",
+        "PostgreSQL",
+        "Flyway",
+        "Testes"
+      ],
+      "repo": "#",
+      "image": "/uploads/projects/swagger-70a77705.png"
+    },
+    {
+      "id": "unspoken",
+      "tech": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Docker"
+      ],
+      "repo": "https://github.com/alissontfraga/UnspokenWords",
+      "image": "/uploads/projects/messages-0ea68a59.png"
+    }
+  ]
+}
