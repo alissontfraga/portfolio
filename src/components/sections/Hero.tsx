@@ -1,0 +1,78 @@
+import { useState } from 'react'
+import { profile } from '../../data/profile'
+import { useLanguage } from '../../i18n/LanguageContext'
+import { ButtonLink } from '../ui/Button'
+import { SocialLinks } from '../ui/SocialLinks'
+import { ArrowRightIcon, DownloadIcon } from '../icons'
+
+export function Hero() {
+  const { t } = useLanguage()
+  const [photoFailed, setPhotoFailed] = useState(false)
+
+  return (
+    <section id="top" className="relative overflow-hidden pb-20 pt-28 sm:pt-32 lg:pb-28">
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
+        <div className="absolute inset-0 bg-grid opacity-70" />
+        <div className="absolute left-1/2 top-[-18rem] h-[34rem] w-[34rem] -translate-x-1/2 rounded-full bg-accent/20 blur-[130px]" />
+        <div className="absolute right-[-6rem] top-1/3 h-72 w-72 rounded-full bg-accent/10 blur-[110px]" />
+      </div>
+
+      <div className="mx-auto grid w-full max-w-6xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-[1.08fr_0.92fr] lg:gap-12">
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-muted">{t.hero.greeting}</p>
+          <h1 className="mt-2 font-display text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
+            <span className="bg-linear-to-r from-white via-white to-white/55 bg-clip-text text-transparent">
+              {profile.name}
+            </span>
+          </h1>
+          <p className="mt-3 font-display text-lg font-medium text-accent sm:text-xl">{t.hero.role}</p>
+          <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted sm:text-base">{t.hero.tagline}</p>
+
+          <div className="mt-8 flex flex-wrap items-center gap-3">
+            <ButtonLink href={profile.resumeUrl} download size="lg">
+              <DownloadIcon className="h-4 w-4" />
+              {t.hero.downloadCv}
+            </ButtonLink>
+            <ButtonLink href="#projetos" variant="outline" size="lg">
+              {t.hero.viewProjects}
+              <ArrowRightIcon className="h-4 w-4" />
+            </ButtonLink>
+          </div>
+
+          <div className="mt-9 flex items-center gap-4">
+            <SocialLinks />
+            <span className="h-px w-10 bg-line" aria-hidden />
+            <span className="text-xs text-muted">{t.hero.scroll}</span>
+          </div>
+        </div>
+
+        <div className="relative mx-auto w-full max-w-[22rem]">
+          <div
+            aria-hidden
+            className="absolute -inset-8 rounded-full bg-linear-to-br from-accent/25 via-transparent to-accent/10 blur-3xl"
+          />
+
+          <div className="relative rounded-full bg-linear-to-br from-accent/50 via-line to-white/5 p-1.5 shadow-[0_30px_80px_-40px_rgba(0,0,0,0.9)]">
+            <div className="relative aspect-square overflow-hidden rounded-full border border-line bg-surface">
+              {!photoFailed && profile.photoUrl ? (
+                <img
+                  src={profile.photoUrl}
+                  alt={t.hero.photoAlt}
+                  onError={() => setPhotoFailed(true)}
+                  className="h-full w-full object-cover"
+                />
+              ) : (
+                <div className="flex h-full w-full items-center justify-center bg-[radial-gradient(circle_at_30%_20%,rgba(241,41,74,0.28),transparent_62%)]">
+                  <span className="font-display text-7xl font-bold tracking-tight text-white/90">
+                    {profile.initials}
+                  </span>
+                </div>
+              )}
+              <div aria-hidden className="pointer-events-none absolute inset-0 rounded-full ring-1 ring-inset ring-white/10" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
