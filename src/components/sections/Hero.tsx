@@ -51,7 +51,7 @@ export function Hero() {
             className="absolute -inset-8 rounded-full bg-linear-to-br from-accent/25 via-transparent to-accent/10 blur-3xl"
           />
 
-          <div className="relative rounded-full bg-linear-to-br from-accent/50 via-line to-white/5 p-1.5 shadow-[0_30px_80px_-40px_rgba(0,0,0,0.9)]">
+          <div className="relative rounded-full bg-linear-to-br from-accent/80 via-line to-accent p-1.5 shadow-[0_30px_80px_-40px_rgba(0,0,0,0.9),14px_20px_50px_-12px_rgba(241,41,74,0.9),24px_30px_90px_-30px_rgba(241,41,74,0.5)]">
             <div className="relative aspect-square overflow-hidden rounded-full border border-line bg-surface">
               {!photoFailed && profile.photoUrl ? (
                 <img
