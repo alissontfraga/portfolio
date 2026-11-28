@@ -30,7 +30,7 @@ export function Footer() {
 
         <a
           href="#top"
-          className="inline-flex items-center gap-2 self-start rounded-full border border-line bg-white/[0.03] px-4 py-2 text-xs font-medium text-muted transition-colors hover:border-accent/50 hover:text-ink md:self-auto"
+          className="inline-flex items-center gap-2 self-start rounded-full border border-line bg-white/3 px-4 py-2 text-xs font-medium text-muted transition-colors hover:border-accent/50 hover:text-ink md:self-auto"
         >
           <ArrowUpIcon className="h-4 w-4" />
           {t.footer.backToTop}

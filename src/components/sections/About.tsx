@@ -24,7 +24,7 @@ export function About() {
             {t.about.stats.map((stat) => (
               <div
                 key={stat.label}
-                className="rounded-xl border border-line bg-white/[0.02] px-4 py-4 transition-colors hover:border-accent/40"
+                className="rounded-xl border border-line bg-white/2 px-4 py-4 transition-colors hover:border-accent/40"
               >
                 <p className="font-display text-2xl font-semibold text-accent">{stat.value}</p>
                 <p className="mt-1 text-[11px] leading-snug text-muted">{stat.label}</p>

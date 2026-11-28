@@ -74,7 +74,7 @@ export function Navbar() {
 
         <div className="flex items-center gap-2">
           <div
-            className="flex items-center rounded-full border border-line bg-white/[0.03] p-0.5 text-[11px] font-semibold"
+            className="flex items-center rounded-full border border-line bg-white/3 p-0.5 text-[11px] font-semibold"
             role="group"
             aria-label="Language"
           >
@@ -109,7 +109,7 @@ export function Navbar() {
             onClick={() => setOpen((value) => !value)}
             aria-expanded={open}
             aria-label={open ? 'Close menu' : 'Open menu'}
-            className="grid h-9 w-9 place-items-center rounded-full border border-line bg-white/[0.03] text-muted transition-colors hover:text-ink lg:hidden"
+            className="grid h-9 w-9 place-items-center rounded-full border border-line bg-white/3 text-muted transition-colors hover:text-ink lg:hidden"
           >
             {open ? <CloseIcon className="h-5 w-5" /> : <MenuIcon className="h-5 w-5" />}
           </button>
@@ -126,7 +126,7 @@ export function Navbar() {
                 onClick={() => setOpen(false)}
                 className={cn(
                   'rounded-lg px-3 py-2.5 text-sm transition-colors',
-                  active === item.id ? 'bg-accent/10 text-accent' : 'text-muted hover:bg-white/[0.04] hover:text-ink',
+                  active === item.id ? 'bg-accent/10 text-accent' : 'text-muted hover:bg-white/4 hover:text-ink',
                 )}
               >
                 {t.nav[item.key]}

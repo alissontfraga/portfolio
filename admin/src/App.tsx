@@ -143,7 +143,7 @@ export default function App() {
               href="http://127.0.0.1:5173"
               target="_blank"
               rel="noreferrer"
-              className="rounded-full border border-line bg-white/[0.03] px-4 py-2 text-xs font-medium text-muted transition-colors hover:border-accent/50 hover:text-ink"
+              className="rounded-full border border-line bg-white/3 px-4 py-2 text-xs font-medium text-muted transition-colors hover:border-accent/50 hover:text-ink"
             >
               Abrir site
             </a>
