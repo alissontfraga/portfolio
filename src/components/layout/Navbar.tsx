@@ -27,6 +27,8 @@ export function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
   const active = useScrollSpy(SECTION_IDS)
+  const resumeUrl = lang === 'en' ? profile.resumeUrlEn : profile.resumeUrlPt
+  const resumeFilename = lang === 'en' ? 'AlissonFraga_CV_En.pdf' : 'AlissonFraga_CV.pdf'
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12)
@@ -103,8 +105,8 @@ export function Navbar() {
           </div>
 
           <ButtonLink
-            href={profile.resumeUrl}
-            download
+            href={resumeUrl}
+            download={resumeFilename}
             className="hidden h-9 px-4 text-xs sm:inline-flex"
           >
             <DownloadIcon className="h-4 w-4" />

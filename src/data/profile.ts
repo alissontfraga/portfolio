@@ -18,7 +18,8 @@ export interface Profile {
   whatsapp: string
   github: string
   linkedin: string
-  resumeUrl: string
+  resumeUrlPt: string
+  resumeUrlEn: string
   photoUrl: string
   projects: ProjectMeta[]
 }

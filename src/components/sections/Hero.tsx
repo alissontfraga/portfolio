@@ -10,8 +10,10 @@ import { ArrowRightIcon, DownloadIcon } from '../icons'
 const CV_LABELS = [content.pt.hero.downloadCv, content.en.hero.downloadCv]
 
 export function Hero() {
-  const { t } = useLanguage()
+  const { t, lang } = useLanguage()
   const [photoFailed, setPhotoFailed] = useState(false)
+  const resumeUrl = lang === 'en' ? profile.resumeUrlEn : profile.resumeUrlPt
+  const resumeFilename = lang === 'en' ? 'AlissonFraga_CV_En.pdf' : 'AlissonFraga_CV.pdf'
 
   return (
     <section id="top" className="relative overflow-hidden pb-20 pt-28 sm:pt-32 lg:pb-28">
@@ -32,7 +34,7 @@ export function Hero() {
           <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted sm:text-base">{t.hero.tagline}</p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <ButtonLink href={profile.resumeUrl} download size="lg">
+            <ButtonLink href={resumeUrl} download={resumeFilename} size="lg">
               <DownloadIcon className="h-4 w-4" />
               <StableLabel variants={CV_LABELS}>{t.hero.downloadCv}</StableLabel>
             </ButtonLink>
