@@ -67,7 +67,7 @@ export function Navbar() {
           <span className="hidden font-display text-sm font-semibold tracking-tight sm:block">{profile.name}</span>
         </a>
 
-        <div className="hidden items-center gap-1 lg:flex">
+        <div className="hidden items-center gap-1 xl:flex">
           {NAV.map((item) => (
             <a
               key={item.id}
@@ -121,7 +121,7 @@ export function Navbar() {
             onClick={() => setOpen((value) => !value)}
             aria-expanded={open}
             aria-label={open ? 'Close menu' : 'Open menu'}
-            className="grid h-9 w-9 place-items-center rounded-full border border-line bg-white/3 text-muted transition-colors hover:text-ink lg:hidden"
+            className="grid h-9 w-9 place-items-center rounded-full border border-line bg-white/3 text-muted transition-colors hover:text-ink xl:hidden"
           >
             {open ? <CloseIcon className="h-5 w-5" /> : <MenuIcon className="h-5 w-5" />}
           </button>
@@ -129,7 +129,7 @@ export function Navbar() {
       </nav>
 
       {open && (
-        <div className="border-t border-line bg-bg/95 backdrop-blur-xl lg:hidden">
+        <div className="border-t border-line bg-bg/95 backdrop-blur-xl xl:hidden">
           <div className="mx-auto grid w-full max-w-6xl grid-cols-2 gap-1 px-5 py-4 sm:px-8">
             {NAV.map((item) => (
               <a
