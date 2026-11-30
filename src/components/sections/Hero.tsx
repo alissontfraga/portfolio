@@ -26,7 +26,7 @@ export function Hero() {
       <div className="mx-auto grid w-full max-w-6xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-[1.08fr_0.92fr] lg:gap-12">
         <div>
           <h1 className="font-display text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
-            <span className="bg-linear-to-r from-white via-white to-white/55 bg-clip-text text-transparent">
+            <span className="text-ink">
               {profile.name}
             </span>
           </h1>
