@@ -6,7 +6,7 @@ A personal portfolio website showcasing my projects, technical skills, professio
 
 ## Preview
 
-![Portfolio preview](./screenshots/portfolio-preview.png)
+![Portfolio preview](./public/portfolio-preview.png)
 
 ## Technologies
 
