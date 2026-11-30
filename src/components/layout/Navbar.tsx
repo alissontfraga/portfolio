@@ -57,7 +57,7 @@ export function Navbar() {
     >
       <nav className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
         <a href="#top" className="group flex shrink-0 items-center gap-2.5" aria-label={profile.name}>
-          <span className="grid h-9 w-9 place-items-center overflow-hidden rounded-xl bg-accent/15 ring-1 ring-accent/30 transition-colors group-hover:bg-accent">
+          <span className="grid h-9 w-9 place-items-center overflow-hidden rounded-xl bg-accent/15 ring-1 ring-accent/30 transition-colors group-hover:bg-pink-950">
             <img
               src="/brand-icon.png"
               alt=""
