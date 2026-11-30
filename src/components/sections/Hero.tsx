@@ -24,16 +24,16 @@ export function Hero() {
       </div>
 
       <div className="mx-auto grid w-full max-w-6xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-[1.08fr_0.92fr] lg:gap-12">
-        <div>
+        <div className="md:text-center lg:text-left">
           <h1 className="font-display text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
             <span className="text-ink">
               {profile.name}
             </span>
           </h1>
           <p className="mt-3 font-display text-lg font-medium text-accent sm:text-xl">{t.hero.role}</p>
-          <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted sm:text-base">{t.hero.tagline}</p>
+          <p className="mx-auto mt-5 max-w-xl text-[15px] leading-relaxed text-muted sm:text-base lg:mx-0">{t.hero.tagline}</p>
 
-          <div className="mt-8 flex flex-wrap items-center gap-3">
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
             <ButtonLink href={resumeUrl} download={resumeFilename} size="lg">
               <DownloadIcon className="h-4 w-4" />
               <StableLabel variants={CV_LABELS}>{t.hero.downloadCv}</StableLabel>
@@ -44,7 +44,7 @@ export function Hero() {
             </ButtonLink>
           </div>
 
-          <div className="mt-9 flex items-center gap-4">
+          <div className="mt-9 flex items-center justify-center gap-4 lg:justify-start">
             <SocialLinks />
             <span className="h-px w-10 bg-line" aria-hidden />
             <span className="text-xs text-muted">{t.hero.scroll}</span>
